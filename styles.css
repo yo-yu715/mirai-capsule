@@ -79,7 +79,8 @@ header.nav{
 }
 .nav-in{max-width:1080px; margin:0 auto; padding:13px 24px; display:flex; align-items:center; justify-content:space-between;}
 .brand{display:flex; align-items:baseline; gap:9px;}
-.brand .name{font-family:var(--serif); font-weight:500; font-size:23px; letter-spacing:.04em; color:var(--ink);}
+.brand .wordmark{display:block; width:110px; height:auto;}
+footer .brand .wordmark{width:96px;}
 .brand .by{font-size:11px; letter-spacing:.12em; color:var(--inkFaint);}
 .nav-right{display:flex; align-items:center; gap:18px;}
 .lang a{font-size:13px; letter-spacing:.05em; color:var(--inkSoft);}
@@ -190,4 +191,14 @@ footer{background:var(--paper); border-top:1px solid var(--line); padding:46px 2
 @media (max-width:600px){
   .fimg.tablet-shot picture{width:min(248px,74vw);}
   .fimg.tablet-shot img{border-radius:28px;}
+}
+
+
+/* Keep the app wordmark and header controls legible on narrow screens. */
+.nav .brand{flex-shrink:0;}
+.nav .lang,.nav .nav-cta{white-space:nowrap;}
+@media(max-width:360px){
+  .nav .brand .wordmark{width:96px;}
+  .nav-right{gap:8px;}
+  .nav-cta{font-size:12px;padding:7px 10px;}
 }
