@@ -202,3 +202,12 @@ footer{background:var(--paper); border-top:1px solid var(--line); padding:46px 2
   .nav-right{gap:8px;}
   .nav-cta{font-size:12px;padding:7px 10px;}
 }
+
+#public-letters{scroll-margin-top:76px;background:linear-gradient(165deg,#f4f2f4,var(--paper) 70%);}
+.public-link{margin:0 0 24px;}
+.public-link a,#faq .a a{text-decoration:underline;text-underline-offset:.22em;}
+#public-letters .eyebrow{font-size:13px;letter-spacing:.06em;text-transform:none;color:var(--wax);}
+.public-screens{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:center;max-width:440px;width:100%;margin:auto;}
+.public-screens img{width:100%;height:auto;border-radius:18px;box-shadow:0 12px 30px #342b2524;}
+.public-screens img:first-child{margin-bottom:30px;}
+@media(max-width:600px){.public-screens{max-width:360px;gap:8px;}.public-screens img{border-radius:13px;}}
