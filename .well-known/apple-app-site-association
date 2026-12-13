@@ -11,6 +11,10 @@
           {
             "/": "/l/*",
             "comment": "Unletter で受け取る手紙の共有リンク"
+          },
+          {
+            "/": "/events/new-year-2027",
+            "comment": "Unletter New Year 2027"
           }
         ]
       }

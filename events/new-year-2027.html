@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="apple-itunes-app" content="app-id=6777921284, app-argument=https://unletter.unbarria.com/events/new-year-2027">
+<title>新年に綴る、未来への手紙 | Unletter</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#40382e;background:#fbf8f1;font:16px/1.85 system-ui,sans-serif}
+main{max-width:39rem;padding:0 22px 50px;margin:auto}nav{display:flex;justify-content:space-between;align-items:center;padding:16px 0}
+nav a{font:600 26px Georgia,serif;text-decoration:none}a,button{color:inherit}button{background:none;border:0;font-size:15px;min-height:44px;padding:0 8px;cursor:pointer;text-decoration:underline}
+img{display:block;width:100%;height:auto;border-radius:18px}h1{font:500 clamp(23px,5.8vw,32px)/1.45 Georgia,"Hiragino Mincho ProN",serif;text-wrap:balance;margin:.4em 0}
+small{display:block;margin:22px 0 4px;color:#745c3b;font-size:14px}p{margin:1em 0}footer{margin-top:22px}
+.store{display:inline-block;text-decoration:none;border-radius:32px;background:#40382e;color:white;padding:9px 26px;font-weight:600}
+html[lang=ja] [lang=en],html[lang=en] [lang=ja]{display:none}
+</style>
+</head>
+<body><main>
+<nav><a id="home" href="/">Unletter</a><button id="language" type="button"><span lang="ja">English</span><span lang="en">日本語</span></button></nav>
+<img alt="" width="1920" height="1080" src="/events/new-year-2027.png">
+<section lang="ja">
+<small>2027年1月1日〜31日（日本時間）</small>
+<h1>新年に綴る、未来への手紙</h1>
+<p>自分へ、大切な人へ、世界の誰かへ。新しい年の始まりに、今の想いを手紙に残してみませんか。</p>
+<p>2027年の干支、羊をかたどった記念封蝋をご用意しました。色は宛先によって変わります。期間中は何度でも使えます。</p>
+<p>ひらく日は、来年の元日でも、思い出の日でも。好きな日をお選びください。「誰かへ」の手紙は、ひらく日を迎えると他の利用者にも公開されます。</p>
+<p>イベントの案内は、対応版のUnletterの「設定」からご覧いただけます。</p>
+</section>
+<section lang="en">
+<small>January 1–31, 2027 (Japan time)</small>
+<h1>New Year Letters to the Future</h1>
+<p>Begin the year with a letter to your future self, a loved one, or someone in the world.</p>
+<p>In Japan, 2027 is the Year of the Sheep. We created a sheep wax seal just for this event. Its color depends on who you write to. Use it as often as you like during the event.</p>
+<p>Choose any opening date, from next New Year’s Day to a date that holds a special memory. Letters written in To Someone become public to other users on that date.</p>
+<p>Find the event in Settings in a supported version of Unletter.</p>
+</section>
+<footer><a class="store" href="https://apps.apple.com/app/id6777921284"><span lang="ja">App Storeで見る</span><span lang="en">View on the App Store</span></a></footer>
+</main>
+<script>
+function setLanguage(ja) {
+  document.documentElement.lang = ja ? 'ja' : 'en';
+  document.getElementById('home').href = ja ? '/' : '/index-en.html';
+  document.title = document.querySelector('section[lang=' + document.documentElement.lang + '] h1').textContent + ' | Unletter';
+}
+setLanguage(/^ja\b/i.test(navigator.language));
+document.getElementById('language').onclick = () => setLanguage(document.documentElement.lang !== 'ja');
+</script>
+</body></html>
